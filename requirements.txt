@@ -1,0 +1,10 @@
+numpy
+pandas
+nflreadpy
+pyarrow
+scikit-learn
+xgboost
+tabpfn
+torch
+matplotlib
+jupyterlab
