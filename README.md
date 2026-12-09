@@ -5,6 +5,7 @@ This CS 4824 project predicts NFL wide receivers' PPR fantasy points per game. I
 ## Getting started
 
 Use Python 3.12 and an internet connection. The notebook downloads data from nflverse through `nflreadpy`; TabPFN also asks for a `TABPFN_TOKEN` when it runs.
+To get the TabPFN token you have to create an account at https://platform.priorlabs.ai/home
 
 ```bash
 git clone https://github.com/andrew-ranucci/CS_4824_Project.git
